@@ -72,6 +72,4 @@ Run it through the framework's own runner or test harness. *(Add the exact comma
 - Cost is roughly linear in the number of cells per call, using flat arrays and an iterative (non-recursive) Tarjan pass for speed.
 - Pruning is conservative: it only returns `DOOMED` when a state is provably unsolvable, so it never throws away a state that could still lead to a solution.
 
-## Team
 
-**my_team**: *add member names here.*
