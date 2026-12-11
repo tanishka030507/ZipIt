@@ -13,7 +13,7 @@ A solved state returns `-DOOMED`, so it always sorts first.
 
 | File | Purpose |
 |------|---------|
-| `search-2.py` | The `Cost` class (team name `my_team`), which is the whole submission |
+| `search-2.py` | The `Cost` class (team name `Zip_Your_Lip`), which is the whole submission |
 | `helpers` | Provided by the framework: `CostFunction` base class and the puzzle `state` object |
 
 ## How it works
